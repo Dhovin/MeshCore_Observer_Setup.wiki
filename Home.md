@@ -1,6 +1,6 @@
 Welcome to the MeshCore Observer Setup wiki!
 
-There are several ways to setup an observer.
+There are several ways to setup an observer:
 
 * Official firmware connected to a PC running software
 * Gessaman's Observer Firmware - For devices that have Wi-Fi or ethernet.
