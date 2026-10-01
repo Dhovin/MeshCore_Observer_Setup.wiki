@@ -1,5 +1,7 @@
 [Home](https://github.com/Dhovin/MeshCore_Observer_Setup/wiki)
 
+[Observer](https://observer.gessaman.com/)
+
 Observer Firmware settings
 ```
 #Get current mqtt setup
