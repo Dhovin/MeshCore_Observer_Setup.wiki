@@ -1,4 +1,4 @@
-
+[Home](https://github.com/Dhovin/MeshCore_Observer_Setup/wiki/OffbandMesh/)
 
 ```
 set wifi.ssid YourSSID
