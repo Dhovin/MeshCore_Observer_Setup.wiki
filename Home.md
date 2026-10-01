@@ -2,7 +2,7 @@ Welcome to the MeshCore Observer Setup wiki!
 
 There are several ways to setup an observer:
 
-* [Official firmware](https://github.com/Dhovin/MeshCore_Observer_Setup/wiki/Official-Firmware) connected to a PC running software
+* [Official firmware](https://github.com/Dhovin/MeshCore_Observer_Setup/wiki/Official-Firmware) - connected to a PC running software
 * [Gessaman's Observer Firmware](https://github.com/Dhovin/MeshCore_Observer_Setup/wiki/Gessaman's-Observer-firmware) - For devices that have Wi-Fi or ethernet.
 * [OffbandMesh custom firmware](https://github.com/Dhovin/MeshCore_Observer_Setup/wiki/OffbandMesh) - a companion node with observer capabilities.
 * [openHop Observer settings](https://github.com/Dhovin/MeshCore_Observer_Setup/wiki/openHop)
