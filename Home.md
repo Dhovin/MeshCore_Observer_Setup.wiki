@@ -4,6 +4,6 @@ There are several ways to setup an observer:
 
 * [Official firmware](https://github.com/Dhovin/MeshCore_Observer_Setup/wiki/Official-Firmware) - Companion node connected to a PC running software
 * [Gessaman's Observer Firmware](https://github.com/Dhovin/MeshCore_Observer_Setup/wiki/Gessaman's-Observer-firmware) - For devices that have Wi-Fi or ethernet.
-* [OffbandMesh custom firmware](https://github.com/Dhovin/MeshCore_Observer_Setup/wiki/OffbandMesh) - a companion node with observer capabilities.
+* [OffbandMesh custom firmware](https://github.com/Dhovin/MeshCore_Observer_Setup/wiki/OffbandMesh) - a companion node with observer capabilities baked in.
 * [openHop Observer settings](https://github.com/Dhovin/MeshCore_Observer_Setup/wiki/openHop)
 * Home Assistant
