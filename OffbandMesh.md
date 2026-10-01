@@ -2,9 +2,12 @@
 
 https://github.com/OffbandMesh/meshcore-firmware
 
-Download the firmware. [https://github.com/OffbandMesh/meshcore-firmware/releases/latest](https://github.com/OffbandMesh/meshcore-firmware/releases/latest)
+1. Download the firmware. [https://github.com/OffbandMesh/meshcore-firmware/releases/latest](https://github.com/OffbandMesh/meshcore-firmware/releases/latest)
 
 Each hardware version has two files. '-merged' versions will reset all memory. It can be used for new setups. otherwise, use the version with out it for upgrades.
+
+2. Go to the [Official Meshcore Firmware](https://meshcore.io/flasher) flasher.
+3. Select the 'Custom Firmware' option form the bottom of the list.
 
 ```
 set wifi.ssid YourSSID
