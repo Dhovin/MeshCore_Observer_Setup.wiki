@@ -1,8 +1,9 @@
 [Home](https://github.com/Dhovin/MeshCore_Observer_Setup/wiki/Home/)
 
-https://github.com/OffbandMesh/meshcore-firmware
+Main Page: https://github.com/OffbandMesh/meshcore-firmware
+MQTT Specific Documentation https://github.com/OffbandMesh/meshcore-firmware/blob/firmware-base/docs/observer-cli-commands.md
 
-OffbandMesh firmware allows for setting up a companion as an observer. It support 10 presets. Use number 0-9 to configure each preset. You can view the pre configured presets with ```mqtt status``` or ```mqtt view <#>``` to view current settings.
+OffbandMesh firmware allows for setting up a companion as an observer. It support 10 presets. Use number 0-9 to configure each preset. 0-5 are pre-configured but can be overridden. You can view the pre configured presets with ```mqtt status``` or ```mqtt view <#>``` to view current settings.
 
 1. Download the firmware. [https://github.com/OffbandMesh/meshcore-firmware/releases/latest](https://github.com/OffbandMesh/meshcore-firmware/releases/latest)
    - Each hardware version has two files. '-merged' versions will reset all memory. It can be used for new setups. otherwise, use the version with out it for upgrades.
