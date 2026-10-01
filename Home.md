@@ -8,7 +8,7 @@ There are several ways to setup an observer:
 * openHop Observer settings
 * Home Assistant
 
-[Official Observer](https://github.com/Dhovin/MeshCore_Observer_Setup/wiki/Official-Observer)
+[Gessaman's Observer firmware](https://github.com/Dhovin/MeshCore_Observer_Setup/wiki/Official-Observer)
 
 [OffbandMesh](https://github.com/Dhovin/MeshCore_Observer_Setup/wiki/OffbandMesh)
 
