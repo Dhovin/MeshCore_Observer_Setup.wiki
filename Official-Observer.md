@@ -1,6 +1,6 @@
 [Home](https://github.com/Dhovin/MeshCore_Observer_Setup/wiki)
 
-[Observer](https://observer.gessaman.com/)
+[Official Observer Flasher Site](https://observer.gessaman.com/)
 
 Observer Firmware settings
 ```
@@ -13,7 +13,7 @@ set mqtt.iata DFW
 #Set NTXMesh Corescope connection (change number to the number to a free slot.)
 set mqtt3.preset ntxmesh
 ```
-Meshcore Packet Capture config
+MeshCore Packet Capture manual config
 ```
 [[broker]]
 name = "ntxmesh"
