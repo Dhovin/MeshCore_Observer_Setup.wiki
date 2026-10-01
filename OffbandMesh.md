@@ -1,5 +1,11 @@
 [Home](https://github.com/Dhovin/MeshCore_Observer_Setup/wiki/Home/)
 
+https://github.com/OffbandMesh/meshcore-firmware
+
+Download the firmware.
+Each hardware version has two files.
+'-merged' versions will reset all memory. It can be used for new setups. otherwise, use the version with out it for upgrades.
+
 ```
 set wifi.ssid YourSSID
 set wifi.pwd YourPSK
