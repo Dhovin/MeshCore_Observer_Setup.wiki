@@ -9,14 +9,13 @@ https://github.com/OffbandMesh/meshcore-firmware
    - Select the downloaded firmware file from the  popup window.
    - Uncheck 'Erase device' if you are upgrading the firmware
    - Click 'Flash'
-4. Browse back to the flasher main page and click 'Console' in the top right.
-5. Enter the Wi-Fi settings into the console.
-
-```
-set wifi.ssid YourSSID
-set wifi.pwd YourPSK
-```
-6. Reboot device
+3. Browse back to the flasher main page and click 'Console' in the top right.
+4. Enter the Wi-Fi settings into the console.
+   ```
+   set wifi.ssid YourSSID
+   set wifi.pwd YourPSK
+   ```
+5. Reboot device
 ```
 wifi status
 set mqtt.iata DFW
