@@ -1,1 +1,1 @@
-openHop Setup
+[Home](https://github.com/Dhovin/MeshCore_Observer_Setup/wiki/Home/)
