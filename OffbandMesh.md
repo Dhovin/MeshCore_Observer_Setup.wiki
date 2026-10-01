@@ -19,7 +19,7 @@ OffbandMesh firmware allows for setting up a companion as an observer. It suppor
    wifi enable
    ```
 5. Reboot device
-6. Connect to console again. Software support 10 presets. Use number 0-9 to configure each preset. Some 
+6. Connect to console again and enter the following commands.
    ```
    wifi status
    set mqtt.iata DFW
