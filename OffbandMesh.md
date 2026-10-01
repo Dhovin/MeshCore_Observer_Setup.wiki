@@ -2,6 +2,8 @@
 
 https://github.com/OffbandMesh/meshcore-firmware
 
+OffbandMesh firmware allows for setting up a companion as an observer. It support 10 presets. Use number 0-9 to configure each preset. You can view the pre configured presets with ```mqtt status``` or ```mqtt view <#>``` to view current settings.
+
 1. Download the firmware. [https://github.com/OffbandMesh/meshcore-firmware/releases/latest](https://github.com/OffbandMesh/meshcore-firmware/releases/latest)
    - Each hardware version has two files. '-merged' versions will reset all memory. It can be used for new setups. otherwise, use the version with out it for upgrades.
 2. Go to the [Official Meshcore Firmware](https://meshcore.io/flasher) flasher.
@@ -14,8 +16,10 @@ https://github.com/OffbandMesh/meshcore-firmware
    ```
    set wifi.ssid YourSSID
    set wifi.pwd YourPSK
+   wifi enable
    ```
 5. Reboot device
+6. Connect to console again. Software support 10 presets. Use number 0-9 to configure each preset. Some 
    ```
    wifi status
    set mqtt.iata DFW
