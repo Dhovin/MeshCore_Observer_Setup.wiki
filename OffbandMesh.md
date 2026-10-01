@@ -1,6 +1,7 @@
 
 
-```set wifi.ssid YourSSID
+```
+set wifi.ssid YourSSID
 set wifi.pwd YourPSK
 ```
 Reboot device
