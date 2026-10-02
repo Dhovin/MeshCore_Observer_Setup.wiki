@@ -12,11 +12,11 @@ The Meshcore Home Assistant Integration allows for up to 4 MQTT Brokers to be ad
 4. Open Manage MQTT Brokers
 5. Use Add Broker
 6. Click Enabled
-7. Server
+7. For Server Use
      ```
      ntxmesh.dhovin.me
      ```
-8. Port
+8. For Port Use
      ```
      8883
      ```
