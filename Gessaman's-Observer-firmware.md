@@ -14,6 +14,8 @@ set mqtt.iata DFW
 set mqtt3.preset ntxmesh
 ```
 
-Other maps our data contributes to 
-Meshtexas - https://analyzer.meshtexas.org/
-Comchan - https://analyzer.comchan.net/
+Other maps our data contributes to:
+
+[Meshtexas - https://analyzer.meshtexas.org/](https://analyzer.meshtexas.org/)
+
+[Comchan - https://analyzer.comchan.net/](https://analyzer.comchan.net/)
