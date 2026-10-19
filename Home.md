@@ -7,3 +7,7 @@ There are several ways to setup an observer:
 * [OffbandMesh custom firmware](https://github.com/Dhovin/MeshCore_Observer_Setup/wiki/OffbandMesh) - a companion node with observer capabilities baked in.
 * [openHop Observer settings](https://github.com/Dhovin/MeshCore_Observer_Setup/wiki/openHop)
 * [Home Assistant (HACS)](https://github.com/Dhovin/MeshCore_Observer_Setup/wiki/Home-Assistant-(HACS))
+
+Other maps our data contributes to:
+ * [Meshtexas - https://analyzer.meshtexas.org/](https://analyzer.meshtexas.org/)
+ * [Comchan - https://analyzer.comchan.net/](https://analyzer.comchan.net/)
