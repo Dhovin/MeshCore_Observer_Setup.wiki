@@ -12,6 +12,10 @@ Welcome to the MeshCore Observer Setup wiki!
  * [Meshtexas - https://analyzer.meshtexas.org/](https://analyzer.meshtexas.org/)
  * [Comchan - https://analyzer.comchan.net/](https://analyzer.comchan.net/)
 
+### Additional Information
+ * [CLI commands](https://github.com/Dhovin/MeshCore_Observer_Setup/blob/main/CLI_COMMANDS.md)
+ * [Hardware support list](https://github.com/Dhovin/MeshCore_Observer_Setup/blob/main/HARDWARE.md)
+
 ### NTXmesh corescope retention policy:
  * Nodes not seen in 7 days are marked inactive
  * Observers not sending data for 7 days will be removed
