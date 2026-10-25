@@ -15,7 +15,7 @@ set wifi.pwd YourWiFiPassword
 reboot
 ```
 
-After the reboot 
+After the reboot connect to the CLI again.
 
 ```
 #Get current mqtt setup
@@ -28,6 +28,7 @@ set mqtt.iata DFW
 set mqtt3.preset ntxmesh
 ```
 
+#### Commands to check the status.
 ```
 get link.status
 get mqtt.status
