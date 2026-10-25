@@ -36,4 +36,4 @@ get mqtt.status
 
 Full setup guide (not ntxmesh specific) is listed [HERE](https://observer.gessaman.com/docs).
 
-by Thund3Duck
+by Thund3rDuck
