@@ -30,6 +30,6 @@ OffbandMesh firmware allows for setting up a companion as an observer. It suppor
    set mqtt.broker.<#>.transport wss
    set mqtt.broker.<#>.auth_type jwt
    set mqtt.broker.<#>.jwt_audience ntxmesh.dhovin.me
-   set mqtt.broker.<#>.jwt_email [email address] *might be option*
+   set mqtt.broker.<#>.jwt_email [email address] #only used for authentication
    mqtt enable <#>
    ```
